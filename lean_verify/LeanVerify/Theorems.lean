@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms passer_ubiquitous_client_reentrancy_blocked
+#print axioms passer_ubiquitous_client_underpaid_rejected
+#print axioms passer_ubiquitous_client_zero_owner_rejected
+#print axioms passer_ubiquitous_client_mint_preserves_cap
+#print axioms passer_ubiquitous_client_mint_conserves_supply_diff
+end LeanVerify
